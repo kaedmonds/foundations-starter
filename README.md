@@ -1,73 +1,19 @@
-# CSC110 Final Activities | Foundations Path
-
-The **Foundations** path ends with two individual components: a _final examination_ and a _Learning by Crafting_ activity. 
-
-The _final exam_ will be similar in style and structure to the midterm exam. The exam is take home, open note, and untimed. It will be given as a Moodle quiz, and will open on the evening of Monday, December 14th, 2026. The exam period will close on **Tuesday, December 22, 2026, at 3:00 p.m.** 
-
-For _Learning by Crafting_, you’ll design two resources for a future CSC110 class: 
-
-1. a homework assignment
-2. an in-class activity. 
-
-Choose topics you found challenging. Writing instructions, anticipating common mistakes, and working through your own materials will help you strengthen your understanding and prepare for the final exam.
-
-Complete both components individually. The deadlines and submission instructions below are for Learning by Crafting.
-
-## What you’ll create
-
-| Artifact | What to include |
-|---|---|
-| **Homework assignment** | Student instructions in the style of CSC110 homework, measurable learning outcomes, starter code that shows where students should write docstrings, and a complete example solution. |
-| **In-class activity** | An instructor guide with learning goals, a materials list, and directions for running the activity. Include the materials students will use, such as slides, a handout, a worksheet, or a physical manipulative. |
-
-Design the homework so students can solve it in more than one way. Aim for a task a typical CSC110 student can complete by writing **20–30 lines of code**, excluding comments and docstrings. Comment your example solution and write a docstring for every function in it.
-
-Choose a **different topic** for the in-class activity. Give students something to do with the concept, such as tracing a loop, explaining why a function behaves unexpectedly, or comparing two approaches. Design the activity so the instructor can see what students understand and where they are getting stuck.
-
-Use GitHub to track your work. You may use additional imports, algorithms, or modules if you can explain how they support the assignment. If you copy a block of code, mark its boundaries with comments, cite the original source next to the block, and include the source in the references at the top of the file.
-
-## Deadlines
-
-| What’s due | Deadline |
-|---|---|
-| Proposal | Monday, November 16, 2026 |
-| Design | Monday, November 23, 2026 |
-| Prototype I | Monday, November 30, 2026 |
-| Prototype II | Monday, December 7, 2026 |
-| Demo Day (optional) | Monday, December 14, 2026 |
-| Final submission | **Tuesday, December 22, 2026, at 3:00 p.m.** |
-
-The final submission deadline is firm.
-
-## Proposal
-
-Use the proposal form linked on Moodle.
-
-Propose two topics from this list: **functions, conditionals, loops, nested loops, strings, and lists**. For each topic, include:
-
-- Two possible learning outcomes for a homework assignment. Use observable verbs from Bloom’s Taxonomy, such as *trace*, *write*, or *debug*.
-- Two common mistakes or misconceptions an in-class activity could help students recognize and address.
-
-## Design
-
-Create a pdf that includes:
-
-- **Topic choices.** Identify which topic you’ll use for the homework and which you’ll use for the in-class activity.
-- **Homework plan.** Describe the overall task and the three or four smaller tasks students will complete to accomplish it.
-- **Activity plan.** Describe what students will do, outline at least two prompts or steps, and explain how they will help surface or address the mistakes or misconceptions you identified.
-- **GitHub progress.** Include a screenshot of your repository, created through the final project assignment on GitHub, showing at least two commits. Edits to Markdown files count.
-
-## Prototypes and final submission
+# Class Activity
 
 
-For each prototype and the final submission, commit and push your work to GitHub, then submit your repository through the corresponding Gradescope assignment. Your repository should contain the current versions of both artifacts, all files needed to run your code, and a `README.md`. Use the README to list the homework learning outcomes and the mistakes or misconceptions addressed by the activity. Explain how to run the code and where to find the activity materials.
+In this activity, you have to debug a program given to you. It should run as a calculator, asking for user input and operations, and then computing their results. However, there are a LOT of issues with this code -- grammatical issues, bugs with conditionals and loops, and a lot of incorrect action words used. Your job is to fix it so the calculator will run.  
 
-Keep the starter code (for example, `[Name]_HW.py`) separate from the example solution. Include any supporting Python files, images, or other materials. If your activity uses a physical manipulative, include a digital copy or enough information for an instructor to reproduce it.
+In addition to the issues within the code, there are also a lot of problems with the input. Remember, when there are no limits on user input, they can input anything. Make sure to limit user input (making sure they're putting in integers when needed, giving them options to pick from when necessary, etc). 
 
-| Milestone | What to submit |
-|---|---|
-| **Prototype I** | A working draft of the homework’s core task and a first version of the activity’s main exercise or prompts. Include a brief outline of how the instructor will run the activity. |
-| **Prototype II · Homework** | Submit a near-complete draft with the learning outcomes, full student instructions, draft starter code, and a draft or detailed outline of the example solution. A reader should be able to follow the assignment from start to finish. |
-| **Prototype II · In-class activity** | Submit a near-complete draft with the learning goals, materials list, step-by-step instructor guide, and draft student materials for each step. Include notes on what student responses or actions would reveal about the misconceptions you identified. A reader should be able to walk through the activity from start to finish. |
-| **Demo Day** | Bring a near-complete version of your materials. Be ready to show how students would get started on the homework or walk through part of the activity. |
-| **Final submission** | The complete homework instructions, learning outcomes, starter code, and working example solution. Include the finished instructor guide, student materials, README, and supporting files. |
+
+# Homework
+
+
+For the homework assignment, create a mad lib for the user to fill out. Make sure to ask for input multiple times and limit the type of input when necessary. Additionally, make sure to create a loop that asks the user if they want to play again. 
+
+The mad lib template is this: 
+
+"A vacation is when you take a trip to some (adjective) place with your (adjective) family. Usually you go to some place
+that is near a/an (noun) or up on a/an (noun). A good vacation place is one where you can ride (plural noun) or play (game) or go hunting for (plural noun). I like
+to spend my time (verb ending in "ing") or (verb ending in "ing").  When parents go on a vacation, they spend their time eating
+three (plural noun) a day, and fathers play golf, and mothers sit around (verb ending in "ing"). Last summer, my little brother fell in a/an (noun) and got poison (plant) all over his (part of the body). My family is going to go to (place), and I will practice (verb ending in "ing"). Parents need vacations more than kids because parents are always very (adjective) and because they have to work (number) hours every day all year making enough (plural noun) to payfor the vacation."
