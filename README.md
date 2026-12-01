@@ -15,5 +15,6 @@ Additionally, there are other things that need to be included, such as:
 - a life counter (this includes the game stopping when the user's life counter hits 0!)
 - showing the position of the letters as they guess
 - a nicely formatted intro and exit from the game
+    - this includes letting the user know how many letters are in the word they picked!
 
 Also, the user needs to be asked if they want to play again. 
