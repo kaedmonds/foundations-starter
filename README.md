@@ -9,11 +9,11 @@ In addition to the issues within the code, there are also a lot of problems with
 # Homework
 
 
-For the homework assignment, create a mad lib for the user to fill out. Make sure to ask for input multiple times and limit the type of input when necessary. Additionally, make sure to create a loop that asks the user if they want to play again. 
+For the homework assignment, your job is to create a hangman game. You will be given a set of words, and a frame of how your code should operate. You need to make sure that the user picks a word within the list given. 
 
-The mad lib template is this: 
+Additionally, there are other things that need to be included, such as:
+- a life counter (this includes the game stopping when the user's life counter hits 0!)
+- showing the position of the letters as they guess
+- a nicely formatted intro and exit from the game
 
-"A vacation is when you take a trip to some (adjective) place with your (adjective) family. Usually you go to some place
-that is near a/an (noun) or up on a/an (noun). A good vacation place is one where you can ride (plural noun) or play (game) or go hunting for (plural noun). I like
-to spend my time (verb ending in "ing") or (verb ending in "ing").  When parents go on a vacation, they spend their time eating
-three (plural noun) a day, and fathers play golf, and mothers sit around (verb ending in "ing"). Last summer, my little brother fell in a/an (noun) and got poison (plant) all over his (part of the body). My family is going to go to (place), and I will practice (verb ending in "ing"). Parents need vacations more than kids because parents are always very (adjective) and because they have to work (number) hours every day all year making enough (plural noun) to payfor the vacation."
+Also, the user needs to be asked if they want to play again. 
