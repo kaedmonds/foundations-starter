@@ -1,12 +1,13 @@
 #debug this program!
 #it should ask user for input and do some math with it
 
-num = int(input("give me an integer: "))
 while True:
+
+    num = int(input("give me an integer: "))
     operator_num = int(input("give me another integer: "))
     print("a = addition, b = subtraction, c = multiplcation, d = division")
     operation = input("what operation do you want to do: ")
-
+    
     if operation == "a":
         add = num + operator_num
         print(f"the first number plus the second number is: {add}")
@@ -26,8 +27,10 @@ while True:
         print("invalid input, try again")
         break
     
+    print()
+    
     cont = input("do you want to do another calculation? y/n ")
-    if cont == 'n':
+    if cont != 'y':
         print("goodbye")
         break
 
