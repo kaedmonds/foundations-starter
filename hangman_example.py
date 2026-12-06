@@ -1,29 +1,31 @@
-#hangman game
 
-
-#given these words
-
-#user input block
-
-words = ['frog', 'anchor', 'velvet', 'lantern', 'ember', 'meadow', 'cinder', 'fable', 'harbor', 'quartz', 'prism', 'whisper', 'cobalt', 'clove', 'caterpillar']
+words = ['frog', 'anchor', 'velvet', 'lantern', 'embark', 'meadow', 'flower', 'fable', 'harbor', 'quartz', 'prism', 'whisper', 'plant', 'clove', 'caterpillar']
 
 def pick_word(words):
-    word_num = int(input("give me a number 1-15: "))
-    word_pick = words[word_num-1]
+    '''this code asks the user to input an integer between 1 and 15, which corresponds to the above list. it then details the game they are playing and also how many letters and lives they have.'''
+    word_num = int(input("give me a number 1-15: "))    
     
-    if 1<= word_num <=15:
-        print("wrong type of input! try an integer next time. :)")
-        print('goodbye')
-        break
-    else:
-        print(f"Welcome to hangman! You've picked word number {word_num}; good luck guessing! This word has {len(word_pick)} letters. You have five lives.")
+    if 1<= word_num <= 15:
+        word_pick = words[word_num-1]
+        print(f"Welcome to hangman! You've picked word number {word_num}; good luck guessing! This word has {len(word_pick)} letters. You have {len(word_pick)} lives.")
         return word_pick
+    
+    else:
+        print("wrong type of input! try an integer in range next time. :)")
+        exit
+
 
 
 def _guess_(word_pick):
-    lives = 5
+    lives = len(word_pick)
     guessed = []
+    
     while lives >0:
+        
+        display_word = [letter if letter in guessed else "_" for letter in word_pick]
+        print()
+        print("Word:"," ".join(display_word))
+        
         guess = input("give me a letter: ")
         
         if guess in guessed:
@@ -36,23 +38,29 @@ def _guess_(word_pick):
             print(f"not quite... you now have {lives} lives.")
             
         elif guess in word_pick:
-            print(f'good job! that letter is in the ___ position.')
-        
+            for index, letter in enumerate(word_pick):
+                if letter == guess:
+                    print(f'good job! that letter is in position {index}.')
         else:
             print("girl what did you just input. try again.")
     
     if lives == 0:
         print(f'good try! your word was: {word_pick}')
-            
+
             
 def main():
-    picked_word = pick_word(words)
-    _guess_(picked_word)
+    while True:
+        picked_word = pick_word(words)
+        _guess_(picked_word)
+        
+        again = input('do you want to play again? y/n ')
+        if again != 'y':
+            print('goodbye!')
+            break
+        else:
+            continue
     
 if __name__ == "__main__":
     main()
     
-    
-#need to make sure if there are multiple places that the letter goes that that works
-
     
