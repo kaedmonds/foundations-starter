@@ -7,7 +7,7 @@ def pick_word(words):
     
     if 1<= word_num <= 15:
         word_pick = words[word_num-1]
-        print(f"Welcome to hangman! You've picked word number {word_num}; good luck guessing! This word has {len(word_pick)} letters. You have {len(word_pick)} lives.")
+        print(f"Welcome to hangman! You've picked word number {word_num}; good luck guessing! This word has {len(word_pick)} letters. You have {len(word_pick) + 2} lives.")
         return word_pick
     
     else:
@@ -15,9 +15,9 @@ def pick_word(words):
         exit
 
 
-
 def _guess_(word_pick):
-    lives = len(word_pick)
+    '''this code asks users to input letters repeatedly until they get the word. it also keeps track of lives, and ends the game once the user is out of lives'''
+    lives = len(word_pick) + 2
     guessed = []
     
     while lives >0:
@@ -32,6 +32,7 @@ def _guess_(word_pick):
             print("you've already guessed this letter!")
         
         guessed.append(guess)
+        print(guessed)
         
         if guess not in word_pick:
             lives -= 1
@@ -40,12 +41,19 @@ def _guess_(word_pick):
         elif guess in word_pick:
             for index, letter in enumerate(word_pick):
                 if letter == guess:
-                    print(f'good job! that letter is in position {index}.')
+                    print(f'good job! that letter is in position {index+1}.')
         else:
             print("girl what did you just input. try again.")
+        
+        if item in guessed == item in word_pick:
+            print('congrats!')
     
     if lives == 0:
         print(f'good try! your word was: {word_pick}')
+        
+    
+    
+    
 
             
 def main():
