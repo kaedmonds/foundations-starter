@@ -1,5 +1,5 @@
 
-words = ['frog', 'anchor', 'velvet', 'lantern', 'embark', 'meadow', 'flower', 'fable', 'harbor', 'quartz', 'prism', 'whisper', 'plant', 'clove', 'caterpillar']
+words = ['frog', 'anchor', 'velvet', 'lantern', 'embark', 'meadow', 'flower', 'table', 'harbor', 'quartz', 'prism', 'whisper', 'plant', 'clove', 'caterpillar']
 
 def pick_word(words):
     '''this code asks the user to input an integer between 1 and 15, which corresponds to the above list. it then details the game they are playing and also how many letters and lives they have.'''
@@ -30,31 +30,30 @@ def _guess_(word_pick):
         
         if guess in guessed:
             print("you've already guessed this letter!")
+
+        #print(guessed)
+        else: 
+            if set(word_pick) <= set(guessed):
+                print(f"Word: {word_pick}")
+                print("congrats! you've won!")
+                break
+            
+            if guess not in word_pick:
+                lives -= 1
+                print(f"not quite... you now have {lives} lives.")
+                    
+            elif guess in word_pick:
+                for index, letter in enumerate(word_pick):
+                    if letter == guess:
+                        print(f'good job! that letter is in position {index+1}.')
         
         guessed.append(guess)
-        print(guessed)
-        
-        if guess not in word_pick:
-            lives -= 1
-            print(f"not quite... you now have {lives} lives.")
-            
-        elif guess in word_pick:
-            for index, letter in enumerate(word_pick):
-                if letter == guess:
-                    print(f'good job! that letter is in position {index+1}.')
-        else:
-            print("girl what did you just input. try again.")
-        
-        if item in guessed == item in word_pick:
-            print('congrats!')
+
     
     if lives == 0:
         print(f'good try! your word was: {word_pick}')
         
     
-    
-    
-
             
 def main():
     while True:
