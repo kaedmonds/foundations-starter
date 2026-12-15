@@ -30,7 +30,7 @@ Students should return a fully debugged calculator: one that functions, limits u
 In terms of skills used, there are plenty! Debugging is the main one, but there needs to be proficiency in loops, strings, conditionals, and general coding grammar to debug it. This activity will help users to strengthen their familiarity with those topics. 
 
 
-##Homework Guide
+## Homework Guide
 
 This homework activity is to create hangman. Students get a Thonny file with 3 functions defined, one of them being the main function. They also get a list of words, and more thorough, step by step instructions than the ones that are in the README.md file. Additionally, they get the code for an updating word display, as it is too difficult to figure out for a standard homework assignment. 
 
