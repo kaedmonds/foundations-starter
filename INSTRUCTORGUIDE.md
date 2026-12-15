@@ -40,7 +40,7 @@ The students need to hand in a functional hangman game, with many limits on user
 - the user needs to be limited to picking words within the given list. For my example, I made them pick an integer equal to the number of words in the list.
 - there needs to be a nicely formatted entry and exit from the game (welcome message, cute drawing, etc)
 - there needs to be a **functional** life counter that updates with each wrong guess.
-      - when this counter hits 0, the game ends at the user's word is revealed
+   - when this counter hits 0, the game ends at the user's word is revealed
 - there needs to be an updating list of letters that have been guessed so that if a user guesses a letter more than once they are alerted to that fact
 - code needs to ask user if they want to play again
 - there need to be docstrings that explain what each function does, and if needed, comments explaining further
