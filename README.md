@@ -26,5 +26,3 @@ For the homework assignment, your job is to create a hangman game. You will be g
 - an updating list of letters
     - this is in part to make sure that the user doesn't get penalized if they guess the same letter twice
       - think about checking with the list of guessed letters to see a) if they've already been guessed and b) if the whole word has been guessed!
-  
-- 
