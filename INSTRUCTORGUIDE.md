@@ -5,7 +5,7 @@
 
 The activity given is a thoroughly bugged piece of code that should run as a calculator. Students should return a fully debugged calculator: one that functions, limits user input, and stops at the correct times. There are multiple paths to doing this!
 
-#### Instructions for Running
+### Instructions for Running
 
 Before giving students this activity, make sure to have gone over:
 - loops (the code uses a while loop)
@@ -27,12 +27,12 @@ Before giving students this activity, make sure to have gone over:
      
 Once you feel students are mostly confident on the above list, give them the Thonny file titled in_class_activity.py.
      
-#### Materials List
+### Materials List
 - Thonny file titled in_class_activity.py
 - README.md
 - once done, Thonny file titled in_class_activity_example.py
 
-#### Learning Goals
+### Learning Goals
 The main learning goal is strengthening basic coding skills, of which there are many used in this assignment. Debugging is the main one, but there needs to be proficiency in loops, strings, conditionals, and general coding grammar to debug it. This activity will help users to strengthen their familiarity with those topics. 
 
 
@@ -40,7 +40,7 @@ The main learning goal is strengthening basic coding skills, of which there are 
 
 This homework activity is to create hangman. Students get a Thonny file with 3 functions defined, one of them being the main function. They also get a list of words, and more thorough, step by step instructions than the ones that are in the README.md file. Additionally, they get the code for an updating word display, as it is too difficult to figure out for a standard homework assignment. 
 
-#### Deliverables and Skills Used
+### Deliverables and Learning Goals
 
 The students need to hand in a functional hangman game, with many limits on user input, a life counter, and the ability to play again. More specifically:
 - the user needs to be limited to picking words within the given list. For my example, I made them pick an integer equal to the number of words in the list.
@@ -51,14 +51,13 @@ The students need to hand in a functional hangman game, with many limits on user
 - code needs to ask user if they want to play again
 - there need to be docstrings that explain what each function does, and if needed, comments explaining further
 
-In terms of skills used, there are a ton:
+In terms of learning goals, most of what students are working on is improving their writing skills. Specifically, they are working on these skills: 
 - writing: this is the primary one, as the students are writing a hangman program
-- debugging: with any program that they are writing, there is a certain level of debugging happening throughout
 - lists: the "guessed" list in my example is where guessed letters are stored
       - this includes appending lists!
-- loops
-- conditionals
 - functions: each of the word functions, how to use the main function
-
+- more basic coding skills that are important but not the main focus like:
+    - conditionals
+    - loops
 
 
