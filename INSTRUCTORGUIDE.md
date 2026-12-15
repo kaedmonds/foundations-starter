@@ -3,9 +3,10 @@
 
 ## In Class Activity Guide
 
-#### Before giving to students...
+The activity given is a thoroughly bugged piece of code that should run as a calculator. Students should return a fully debugged calculator: one that functions, limits user input, and stops at the correct times. There are multiple paths to doing this!
 
-The activity given is a thoroughly bugged piece of code that should run as a calculator. 
+#### Instructions for Running
+
 Before giving students this activity, make sure to have gone over:
 - loops (the code uses a while loop)
     - both how to use them, and also how to write them (grammatically speaking)
@@ -23,11 +24,16 @@ Before giving students this activity, make sure to have gone over:
         - limiting input for asking to play again ("y/n")
     -  exiting loops
         - "stop" vs "break"
+     
+Once you feel students are mostly confident on the above list, give them the Thonny file titled in_class_activity.py.
+     
+#### Materials List
+- Thonny file titled in_class_activity.py
+- README.md
+- once done, Thonny file titled in_class_activity_example.py
 
-#### Deliverables and Skills Used
-Students should return a fully debugged calculator: one that functions, limits user input, and stops at the correct times. There are multiple paths to doing this!
-
-In terms of skills used, there are plenty! Debugging is the main one, but there needs to be proficiency in loops, strings, conditionals, and general coding grammar to debug it. This activity will help users to strengthen their familiarity with those topics. 
+#### Learning Goals
+The main learning goal is strengthening basic coding skills, of which there are many used in this assignment. Debugging is the main one, but there needs to be proficiency in loops, strings, conditionals, and general coding grammar to debug it. This activity will help users to strengthen their familiarity with those topics. 
 
 
 ## Homework Guide
