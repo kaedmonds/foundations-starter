@@ -5,6 +5,10 @@ In this activity, you have to debug a program given to you. It should run as a c
 
 In addition to the issues within the code, there are also a lot of problems with the input. Remember, when there are no limits on user input, they can input anything. Make sure to limit user input (making sure they're putting in integers when needed, giving them options to pick from when necessary, etc). 
 
+### You are expected to
+- debug the code to create a functional calculator
+- create limits on user input to make sure the calculator will run
+
 
 # Homework
 
@@ -14,7 +18,8 @@ For the homework assignment, your job is to create a hangman game. You will be g
 Additionally, there are other things that need to be included, such as:
 - a life counter (this includes the game stopping when the user's life counter hits 0!)
 - showing the position of the letters as they guess
+    - there is a section of code given to you to help with this!
 - a nicely formatted intro and exit from the game
     - this includes letting the user know how many letters are in the word they picked!
-
-Also, the user needs to be asked if they want to play again. 
+- the ability to play again if the user wants
+- docstrings defining each function and comments if you need them
