@@ -28,3 +28,31 @@ Before giving students this activity, make sure to have gone over:
 Students should return a fully debugged calculator: one that functions, limits user input, and stops at the correct times. There are multiple paths to doing this!
 
 In terms of skills used, there are plenty! Debugging is the main one, but there needs to be proficiency in loops, strings, conditionals, and general coding grammar to debug it. This activity will help users to strengthen their familiarity with those topics. 
+
+
+##Homework Guide
+
+This homework activity is to create hangman. Students get a Thonny file with 3 functions defined, one of them being the main function. They also get a list of words, and more thorough, step by step instructions than the ones that are in the README.md file. Additionally, they get the code for an updating word display, as it is too difficult to figure out for a standard homework assignment. 
+
+#### Deliverables and Skills Used
+
+The students need to hand in a functional hangman game, with many limits on user input, a life counter, and the ability to play again. More specifically:
+- the user needs to be limited to picking words within the given list. For my example, I made them pick an integer equal to the number of words in the list.
+- there needs to be a nicely formatted entry and exit from the game (welcome message, cute drawing, etc)
+- there needs to be a **functional** life counter that updates with each wrong guess.
+      - when this counter hits 0, the game ends at the user's word is revealed
+- there needs to be an updating list of letters that have been guessed so that if a user guesses a letter more than once they are alerted to that fact
+- code needs to ask user if they want to play again
+- there need to be docstrings that explain what each function does, and if needed, comments explaining further
+
+In terms of skills used, there are a ton:
+- writing: this is the primary one, as the students are writing a hangman program
+- debugging: with any program that they are writing, there is a certain level of debugging happening throughout
+- lists: the "guessed" list in my example is where guessed letters are stored
+      - this includes appending lists!
+- loops
+- conditionals
+- functions: each of the word functions, how to use the main function
+
+
+
